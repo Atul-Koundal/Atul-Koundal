@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Atul </h1>
 
 <p align="center">
-  Software Engineer · CSE @ NIT Hamirpur
+  Engineering Student · CSE @ NIT Hamirpur
 </p>
 
 <p align="center">
