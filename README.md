@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./profile.gif" width="100%" alt="Profile GIF">
+</div>
+
 ```console
 $ docker ps
 NAME        IMAGE   DOES                                          REPO
