@@ -8,7 +8,7 @@ protoverse  go      tick-based space strategy game backend        Atul-Koundal/p
 mocode      ts      write human movement as text, see it in 3D    Atul-Koundal/Mocode
 ```
 <div align="center">
-  <img src="./profile.gif" width="100%" alt="Profile GIF">
+  <img src="./profile.gif" width="20%" alt="Profile GIF">
 </div>
 
 [FlowChan](https://github.com/Atul-Koundal/FlowChan) · [SnailDB](https://github.com/Atul-Koundal/SnailDB) · [protoverse](https://github.com/Atul-Koundal/protoverse) · [Mocode](https://github.com/Atul-Koundal/Mocode)
