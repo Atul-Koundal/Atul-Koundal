@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile.gif" width="200" alt="Profile animation">
+  <img src="./profile.gif" width="120" alt="Profile animation">
 </p>
 
 <hr>
@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/runatlantis/atlantis">Atlantis</a> ·
   <a href="https://github.com/jaegertracing/jaeger">Jaeger</a> ·
-  <a href="https://github.com/kubernetes-sigs/headlamp">Headlamp</a>
+  <a href="https://github.com/kubernetes-sigs/headlamp">Headlamp</a> .
   <a href="https://github.com/learning-unlimited/ESP-Website">ESP-Website</a>
 </p>
 
