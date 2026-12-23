@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile.gif" width="300" alt="Profile animation">
+  <img src="./profile.gif" width="200" alt="Profile animation">
 </p>
 
 <hr>
